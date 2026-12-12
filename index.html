@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A5X Industries · Day 2 · IoT 3D Lab</title>
+<link rel="stylesheet" href="assets/fonts/poppins.css">
+<meta name="description" content="A5X Industries Robotics, IoT and AI workshop: interactive 3D lab of sensors, microcontrollers, motors and drivers.">
+<meta name="theme-color" content="#3d2686">
+<link rel="icon" href="assets/images/brand/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header><img class="mh lg" alt="A5X Industries logo"><h1><small>A5X INDUSTRIES · DAY 2 · IOT FUNDAMENTALS</small>Input → Process → Output</h1>
+<nav id="nav"></nav><button id="pf" title="Full screen" aria-label="Full screen"></button></header>
+<section id="cover"><div class="cwrap"><div class="ctx">
+<div class="brand"><img class="lg" alt="A5X logo"><div><div class="bn">A5X</div><div class="bt">IMPOSSIBLE ENGINEERING</div><div class="bi">A5X Industries</div></div></div>
+<div class="pl"><span class="p1">STEM WORKSHOP SERIES</span><span class="p2">DAY 2 · IoT 3D LAB</span></div>
+<h2 class="ct"><span>Robotics, IoT &amp; AI</span> Workshop</h2>
+<p class="cs">A Hands-On Engineering Experience</p>
+<div class="pl"><span class="po">4 Days, Hands-On</span><span class="po">Robotics · IoT · AI · Drones</span></div>
+<button class="go" data-k="f">Start Day 2 Lab →</button></div>
+<div class="cst" id="cst"><div class="orb o1"></div><div class="orb o2"></div><div class="glow"></div><div class="flr"></div><div class="mw"><video class="mcv" id="cm" src="assets/videos/mascot-cover-circle.mp4" autoplay loop muted playsinline aria-label="A5X robot mascot animation"></video></div></div></div></section>
+<section id="end"><div class="cwrap e"><div class="ctx">
+<div class="brand"><img class="lg" alt="A5X logo"><div><div class="bn">A5X</div><div class="bt">IMPOSSIBLE ENGINEERING</div><div class="bi">A5X Industries</div></div></div>
+<h2 class="et">Join Us &amp; Build the Future!</h2><p class="es">Your journey into robotics, IoT, and AI starts here</p>
+<div class="pl lk"><a href="https://www.a5x.in" target="_blank" rel="noopener">www.a5x.in</a><a href="mailto:info@a5x.in">info@a5x.in</a><a href="https://www.instagram.com/a5x.in" target="_blank" rel="noopener">Instagram @a5x.in</a></div>
+<p class="th">Thank you for learning with us! 🚀</p></div>
+<div class="cst sm"><div class="orb o1"></div><div class="glow"></div><div class="flr"></div><div class="mw"><video class="mcv" src="assets/videos/mascot-hero.mp4" autoplay loop muted playsinline aria-label="A5X robot mascot animation"></video></div></div></div></section>
+<section id="flow">
+<div class="hero"><video id="hm" src="assets/videos/mascot-cover.webm" autoplay loop muted playsinline aria-label="A5X mascot"></video><div class="bub"><b>Hi, I’m A5X Bot! 👋</b><br>A machine works in 3 steps: it <b style="font-size:inherit">senses</b> (Input), <b style="font-size:inherit">thinks</b> (Process) and <b style="font-size:inherit">acts</b> (Output). Tap any chip below to meet the real component.</div></div>
+<div class="row">
+<div class="card"><h2>1 · INPUT</h2><p>Sensors feel the real world (heat, light, distance, motion) and turn it into an electrical signal.</p><div id="fi"></div></div>
+<div class="arrow">➜</div>
+<div class="card"><h2>2 · PROCESS</h2><p>The microcontroller is the brain. It reads the signal, runs our code (if / else) and decides what to do.</p><div id="fp"></div></div>
+<div class="arrow">➜</div>
+<div class="card"><h2>3 · OUTPUT DEVICES</h2><p>Output devices act on the decision: motors move the robot and motor drivers power them. LEDs and buzzers are outputs too.</p><div id="fo"></div></div>
+</div>
+<p class="ex">Example: Fire Sensor detects flame → Arduino decides “fire!” → Motor drives the rescue robot to the spot.</p>
+</section>
+<section id="lab"><div id="list"></div>
+<div id="vw"><div id="tg"></div><canvas id="cv"></canvas><div id="ph"><img id="pi" alt=""><div id="pb"></div><small>Tap the photo to go back to 3D</small></div><button id="fs">⛶ Full screen</button><div id="ft"></div><span id="hint">Drag = peek around · Scroll = zoom · Tap = full screen</span><div id="mg"><div id="mb"></div><img id="mi" alt=""></div></div>
+<div id="side"></div></section>
+<script src="js/vendor/three.min.js"></script>
+<script>if(location.protocol==='file:')document.write('<script src="js/offline-textures.js"><\/script>')</script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body></html>
